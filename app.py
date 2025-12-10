@@ -9,15 +9,16 @@ import cv2
 
 try:
     # Conexão com o MongoDB Atlas
-    uri = "mongodb+srv://williansoliveira12_db_user:jhcEWMbznWA7FAO2@cluster0.7uqhlrf.mongodb.net/?appName=Cluster0"
+    uri = "mongodb+srv://ericaljesus_db_user:rOCFjp2BUE76Qu8Q@clusteraulasrafael.xu0bcax.mongodb.net/?appName=ClusterAulasRafael"
     client = MongoClient(uri)
     db = client['midias']
     fs = gridfs.GridFS(db)
 except Exception as e:
     st.warning(f'Algo deu errado ao conectar no banco de dados: {e}')
 
-st.title("Projeto de Análise de Pixels")
-st.write('Feito no curso de Inteligência e Análise de Dados - Senai Suíço-Brasileira')
+st.title("👨‍🔬 Reconhecimento Facial: Comparação com Base de Dados FEI")
+st.write('Este projeto é uma entrega do Curso de Inteligência e Análise de Dados - Senai Suíço-Brasileira, '
+    f'desenvolvido sob a orientação do Professor **RAFAEL NOBRE ORSI**.')
 
 # Buscar todos os arquivos armazenados no GridFS
 arquivos = list(fs.find())
