@@ -9,7 +9,7 @@ import cv2
 
 try:
     # Conexão com o MongoDB Atlas
-    uri = "mongodb+srv://ericaljesus_db_user:rOCFjp2BUE76Qu8Q@clusteraulasrafael.xu0bcax.mongodb.net/?appName=ClusterAulasRafael"
+    uri = "mongodb+srv://williansoliveira12_db_user:jhcEWMbznWA7FAO2@cluster0.7uqhlrf.mongodb.net/?appName=Cluster0"
     client = MongoClient(uri)
     db = client['midias']
     fs = gridfs.GridFS(db)
